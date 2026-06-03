@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thân Chí Tuấn - Digital Portfolio</title>
+    <style>
+        :root {
+            --primary-color: #002060; /* Màu xanh thương hiệu HSB VNU */
+            --secondary-color: #2e84c1;
+            --accent-color: #e67e22;
+            --bg-light: #f4f6f7;
+            --text-main: #2c3e50;
+            --text-muted: #7f8c8d;
+            --card-bg: #ffffff;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            color: var(--text-main);
+            background-color: var(--bg-light);
+            line-height: 1.6;
+        }
+
+        /* Layout Container */
+        .portfolio-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* Header Section */
+        header {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 40px 30px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            font-size: 28pt;
+            margin-bottom: 5px;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+        }
+
+        header p.subtitle {
+            font-size: 13pt;
+            color: #bdc3c7;
+            margin-bottom: 15px;
+            font-style: italic;
+        }
+
+        .meta-info {
+            display: block;
+            border-top: 1px solid rgba(255,255,255,0.2);
+            padding-top: 15px;
+            font-size: 11pt;
+        }
+
+        .meta-info span {
+            margin-right: 25px;
+        }
+
+        /* Section Styling */
+        section {
+            background: var(--card-bg);
+            padding: 30px;
+            border-radius: 8px;
+            margin-bottom: 25px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+
+        h2 {
+            color: var(--primary-color);
+            font-size: 16pt;
+            margin-bottom: 15px;
+            border-left: 5px solid var(--secondary-color);
+            padding-left: 12px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        h3 {
+            color: var(--secondary-color);
+            font-size: 12.5pt;
+            margin-top: 15px;
+            margin-bottom: 8px;
+            font-weight: 600;
+        }
+
+        p {
+            font-size: 11pt;
+            text-align: justify;
+            margin-bottom: 12px;
+        }
+
+        ul, ol {
+            margin-left: 20px;
+            margin-bottom: 12px;
+            font-size: 11pt;
+        }
+
+        li {
+            margin-bottom: 6px;
+        }
+
+        /* Callout Prompt Boxes */
+        .prompt-box {
+            background-color: #f8f9fa;
+            border-left: 4px solid var(--primary-color);
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 0 4px 4px 0;
+        }
+
+        .prompt-title {
+            font-weight: bold;
+            color: var(--primary-color);
+            margin-bottom: 5px;
+            font-size: 10.5pt;
+        }
+
+        .prompt-content {
+            font-style: italic;
+            color: #34495e;
+            font-size: 10pt;
+        }
+
+        /* Matrix Table */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+        }
+
+        th {
+            background-color: var(--primary-color);
+            color: white;
+            font-weight: 600;
+            padding: 12px;
+            font-size: 10.5pt;
+            border: 1px solid #d6dbdf;
+        }
+
+        td {
+            padding: 12px;
+            border: 1px solid #d6dbdf;
+            font-size: 10pt;
+            vertical-align: top;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: var(--text-muted);
+            font-size: 10pt;
+            margin-top: 40px;
+            border-top: 1px solid #e2e8f0;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="portfolio-container">
+        
+        <!-- HEADER -->
+        <header>
+            <h1>THÂN CHÍ TUẤN</h1>
+            <p class="subtitle">Chuyên ngành: Quản trị Dịch vụ khách hàng và Chăm sóc sức khỏe (HHS)</p>
+            <div class="meta-info">
+                <span><strong>Mã sinh viên:</strong> 25080584</span>
+                <span><strong>Trường:</strong> Quản trị và Kinh doanh (HSB) - ĐHQGHN</span>
+                <span><strong>Học phần:</strong> Môi trường số và Kỹ năng bổ trợ nâng cao</span>
+            </div>
+        </header>
+
+        <!-- TRIẾT LÝ HÀNH TRÌNH -->
+        <section id="summary">
+            <h2>Triết lý hành trình & Đúc kết tư duy</h2>
+            <p>Qua quá trình thực hiện học tập và xây dựng Portfolio thực tế, mình nhận ra một bài học sâu sắc: <strong>công nghệ số không chỉ là công cụ thuần túy mà còn là một phương thức tư duy hoàn chỉnh.</strong> Phía sau mỗi kỹ năng số là cả một hệ thống nguyên tắc và cấu trúc logic vận hành chặt chẽ, đòi hỏi chúng ta phải học tập, tiếp cận một cách bài bản, hệ thống và có lộ trình rõ ràng chứ không thể làm theo bản năng.</p>
+            <p>Bước chuyển mình lớn nhất trong hành trình này chính là kỹ năng <strong>Kỹ nghệ câu lệnh (Prompt Engineering)</strong> — yếu tố định hình lại hoàn toàn cách thức tương tác giữa mình và trí tuệ nhân tạo (AI). Thay vì những câu lệnh ngẫu nhiên, việc biết cách đặt ngữ cảnh chuyên sâu, gán vai trò chuyên gia rõ ràng và áp đặt các tiêu chí yêu cầu cụ thể đã giúp mình tối ưu hóa quy trình, nhận về kết quả chất lượng, đột phá vượt trội hơn hẳn so với trước đây.</p>
+        </section>
+
+        <!-- NGHIÊN CỨU CHÍNH SÁCH AI -->
+        <section id="policy">
+            <h2>I. Nghiên cứu chính sách sử dụng AI tại VNU-HSB</h2>
+            
+            <h3>1. Tóm tắt các điểm cốt lõi trong chính sách</h3>
+            <p>Trường Quản trị và Kinh doanh (HSB) - ĐHQGHN ban hành chính sách công nghệ số quy định AI là công cụ bổ trợ phát triển năng lực cá nhân, cấm tuyệt đối các hành vi đạo văn hoặc sao chép nguyên văn sản phẩm của thuật toán để biến thành kết quả cá nhân mà không qua kiểm duyệt. Sinh viên bắt buộc phải đảm bảo ba nguyên tắc: Minh bạch nguồn gốc, Chịu trách nhiệm 100% về dữ liệu nộp và Xác thực tính chính xác khoa học của thông tin trước khi công bố.</p>
+
+            <h3>2. So sánh đối chiếu hệ thống chính sách</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th style="width: 25%;">Tiêu chí phân tích</th>
+                        <th style="width: 38%;">Quy định tại VNU-HSB</th>
+                        <th style="width: 37%;">Quy định tại các trường Đại học lớn</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Mức độ can thiệp cho phép</strong></td>
+                        <td>Đóng vai trò trợ lý định hướng ý tưởng, gợi ý giải thuật toán toán học và tối ưu cấu trúc bài viết.</td>
+                        <td>Các trường kỹ thuật phân cấp theo môn học cụ thể; một số trường quốc tế yêu cầu khai báo phần trăm % đóng góp chi tiết của AI.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Biện pháp kiểm soát & Chế tài</strong></td>
+                        <td>Sử dụng hệ thống phần mềm quét đạo văn phối hợp với vấn đáp trực tiếp. Gian lận học thuật nhận điểm 0 và hạ điểm rèn luyện.</td>
+                        <td>Áp dụng quy chế kỷ luật học vụ nghiêm ngặt từ đình chỉ học phần đến cảnh cáo toàn trường tùy mức độ nghiêm trọng.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- TƯƠNG TÁC SÁNG TẠO VÀ DIỄN GIẢI THUẬT TOÁN -->
+        <section id="artifacts">
+            <h2>II. Thực hiện nhiệm vụ học tập có sự hỗ trợ sáng tạo của AI</h2>
+            <p><strong>Dự án thực thi:</strong> Thiết lập giải thuật toán mô phỏng hệ thống hàng đợi tự động (Queueing Theory) tối ưu hóa luồng di chuyển và trải nghiệm tiếp đón bệnh nhân tại các cơ sở y tế thông minh.</p>
+            
+            <h3>1. Nhật ký hệ thống Prompt kỹ thuật</h3>
+            
+            <div class="prompt-box">
+                <div class="prompt-title">Prompt Khởi tạo ngữ cảnh (Role-playing & Contextual Prompt):</div>
+                <div class="prompt-content">"Tôi là sinh viên chuyên ngành Quản trị Dịch vụ khách hàng và Chăm sóc sức khỏe tại HSB. Hãy đóng vai một kiến trúc sư hệ thống y tế cấp cao, gợi ý cấu trúc giải thuật hàng đợi dựa trên mô hình M/M/c queue bằng ngôn ngữ Python giúp tối ưu hóa thời gian chờ đợi của bệnh nhân tại sảnh."</div>
+            </div>
+
+            <div class="prompt-box">
+                <div class="prompt-title">Prompt Tinh chỉnh chuyên sâu (Refinement Prompt):</div>
+                <div class="prompt-content">"Cập nhật đoạn mã nguồn trên, bổ sung thư viện PriorityQueue để phân cấp ưu tiên xử lý đặc biệt cho bệnh nhân khẩn cấp hoặc người già, đồng thời ghi chú chi tiết các hàm giải thuật bằng tiếng Việt theo quy chuẩn PEP8."</div>
+            </div>
+
+            <h3>2. Đánh giá và Đóng góp chất xám cá nhân thực tế</h3>
+            <p>Mã nguồn do AI cung cấp ban đầu chỉ mang tính chất lý thuyết thô. Mình đã bổ sung các đóng góp thực tế cá nhân quan trọng như:</p>
+            <ul>
+                <li><strong>Sửa lỗi logic đồng cấp:</strong> AI bỏ qua điều kiện các bệnh nhân có mức ưu tiên trùng nhau. Mình đã tích hợp thêm biến định thời gian (timestamp) để xử lý theo nguyên tắc "Ai đến trước phục vụ trước" (FIFO) trong cùng một nhóm ưu tiên.</li>
+                <li><strong>Cấu trúc hóa tham số thực tế:</strong> Thay đổi thời gian phục vụ cố định của AI thành phân phối xác suất Poisson dựa trên các số liệu khảo sát thực tế tại các bệnh viện Việt Nam nhằm tăng tính thực tiễn cho mô hình.</li>
+            </ul>
+
+            <h3>3. Tuyên bố sử dụng AI minh bạch (Academic Citation)</h3>
+            <p style="font-style: italic; color: var(--text-muted); background: #f8f9fa; padding: 10px; border-left: 3px solid var(--secondary-color);">
+                "Hệ thống khung của giải thuật toán PriorityQueue tại file simulation_hhs.py được tham khảo ý tưởng và cấu trúc lớp sơ bộ từ mô hình ngôn ngữ lớn GPT-4 vào ngày 03/06/2026. Toàn bộ phần sửa đổi logic biên, xử lý trùng hàng đợi, tối ưu phân phối Poisson và kiểm thử ứng dụng do sinh viên Thân Chí Tuấn tự thực hiện thủ công."
+            </p>
+        </section>
+
+        <!-- TƯ DUY PHẢN BIỆN VỀ ĐẠO ĐỨC AI -->
+        <section id="ethics">
+            <h2>III. Tư duy phản biện về vai trò và đạo đức của AI trong môi trường số</h2>
+            
+            <h3>1. Ranh giới giữa hỗ trợ học tập và gian lận học thuật</h3>
+            <p>Ranh giới nằm ở sự chủ động làm chủ kiến thức và tính minh bạch. Sử dụng AI làm trợ lý phân tích, tối ưu cú pháp lập trình hay mở rộng góc nhìn đề cương là hỗ trợ hợp lý. Ngược lại, phó mặc hoàn toàn cho AI viết toàn bộ bài luận, chạy code thay từ đầu đến cuối mà bản thân không hiểu bản chất thuật toán chính là gian lận, triệt tiêu tư duy khoa học.</p>
+
+            <h3>2. Khía cạnh bảo mật và Đạo đức ngành Chăm sóc sức khỏe (HHS)</h3>
+            <p>Đặc thù ngành dịch vụ y tế và sức khỏe đặt ra các giới hạn đạo đức nghiêm ngặt khi ứng dụng công nghệ số:</p>
+            <ul>
+                <li><strong>Bảo mật dữ liệu:</strong> Tuyệt đối không nạp thông tin cá nhân hay bệnh án thực tế của bệnh nhân lên các hệ thống AI công cộng để phân tích, tránh nguy cơ rò rỉ dữ liệu riêng tư nghiêm trọng.</li>
+                <li><strong>Tính xác thực y khoa:</strong> AI hoạt động theo xác suất chuỗi từ ngữ, dễ gặp hiện tượng ảo tưởng thông tin (Hallucination). Mọi kết quả tư vấn hay quy trình vận hành dịch vụ do AI đưa ra bắt buộc phải có sự kiểm duyệt, thẩm định chuyên môn khắt khe từ chuyên gia con người trước khi áp dụng.</li>
+            </ul>
+        </section>
+
+        <!-- FOOTER -->
+        <footer>
+            <p>© 2026 Thân Chí Tuấn - HSB VNU Portfolio. Thiết kế tối ưu hóa cấu trúc học thuật.</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
